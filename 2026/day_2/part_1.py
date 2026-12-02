@@ -1,17 +1,11 @@
 import sys
 from pathlib import Path
-import math
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from helpers import turn_input_into_array
 
 input_path = Path(__file__).parent / "input.txt"
-
 part1_input = turn_input_into_array(input_path)
-
-# Take in input from file, work how far robot has travelled.
-# ROYGBVROYGBV as a enum and work out the distances between each colour of point
-# So R > R would be 6
 
 def calculate_distance_travelled_between_points(point_a, point_b):
     waypoints = ['r', 'o', 'y', 'g', 'b', 'v']
