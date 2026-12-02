@@ -4,6 +4,12 @@ def sanitize_input_return_array(file_path):
 
     return list(map(int, input_text.splitlines()))
 
+def turn_input_into_array(file_path):
+    with open(file_path, "r") as file:
+        input_text = file.read()
+
+    return list(input_text)
+
 
 def  find_top_n_frequent_lines(file_path, n=3):
     counted_input = {}
